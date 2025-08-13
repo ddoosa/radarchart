@@ -1,4 +1,4 @@
-# kubo-midoribon-julia
+# tribble
 
 久保拓弥『データ解析のための統計モデリング入門』をJuliaでやってみます。
 
@@ -12,16 +12,16 @@
 以下、閲覧用のリンクです。
 
 * 第2章「確率分布と統計モデルの最尤推定」
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_02.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_02.ipynb
 * 第3章「一般化線型モデル（GLM） ---ポアソン回帰---」
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_03.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_03.ipynb
 * 第4章「GLMのモデル選択 ---AICとモデルの予測の良さ---」
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_04.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_04.ipynb
 * 第5章「GLMの尤度比検定と検定の非対称性」
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_05.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_05.ipynb
 * 第6章「GLMの応用範囲を広げる ---ロジスティック回帰など---」
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_06.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_06.ipynb
 * 第7章「一般化線形混合モデル（GLMM） ---個体差のモデリング---」（途中）
-  - https://nbviewer.jupyter.org/github/JikanBae/kubo-midoribon-julia/blob/master/Chapter_07.ipynb
+  - https://nbviewer.jupyter.org/github/JikanBae/tribble/blob/master/Chapter_07.ipynb
 
 上記のものは遅々として進んでいませんが、すでに同様の試みを[matsueushiさんがやられている](https://github.com/matsueushi/kubo_analysis_julia)ので、そちらをご覧いただくほうが良いかと思います。
